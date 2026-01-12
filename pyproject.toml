@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "coi-experiment"
+version = "0.1.0"
+description = ""
+authors = ["Jarosław Świerek <jaroslaw.swierek@htdhealth.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.13"
+pydantic = "^2.12.5"
+typer = "^0.21.1"
+sqlmodel = "^0.0.31"
+pydantic-settings = "^2.12.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
